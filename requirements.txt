@@ -1,0 +1,9 @@
+pytubefix>=2.2.0
+pydub>=0.25.1
+# pydub 需要 ffmpeg 才能處理音頻文件
+# 在 Ubuntu/Debian 上安裝 ffmpeg:
+# sudo apt-get install ffmpeg
+# 在 macOS 上安裝 ffmpeg:
+# brew install ffmpeg
+# 在 Windows 上安裝 ffmpeg:
+# 從 https://ffmpeg.org/download.html 下載並添加到系統路徑
