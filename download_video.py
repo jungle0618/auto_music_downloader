@@ -94,20 +94,20 @@ def download_all_video_from_playlist(playlist_url: str, download_dir: str = None
 
 
 if __name__ == "__main__":
-    url = "https://www.youtube.com/watch?v=ZsvJUh03MwI&list=RDEMmKGq5l47gs19ehcXIftEXg&index=7&pp=8AUB0gcJCQMKAYcqIYzv"
-    playlist_url = "https://www.youtube.com/playlist?list=PLkc6qZ_s5R1vIj_3GNgmIwf0teEEdCe6K"
-    download_dir = "/home/piyanparty/Music/Morfonica"
+    url = ""
+    playlist_url = ""
+    download_dir = ""
     
     a = input("輸入 1 下載單一影片，輸入 2 下載播放清單: ")
     if a == "1":
         try:
             url
-            url != ""
+            assert url != ""
         except:
             url = input("輸入 YouTube 影片網址: ")
         try:
             download_dir
-            download_dir != ""
+            assert download_dir != ""
         except:
             download_dir = input("輸入下載目錄 (預設為 ~/Music): ")
             if download_dir == "":
@@ -118,14 +118,14 @@ if __name__ == "__main__":
     elif a == "2":
         try:
             playlist_url
-            playlist_url != ""
+            assert playlist_url != ""
         except:
             playlist_url = input("輸入 YouTube 播放清單網址: ")
         try:
             download_dir
-            download_dir != ""
+            assert download_dir != ""
         except:
             download_dir = input("輸入下載目錄 (預設為 ~/Music): ")
             if download_dir == "":
-                download_dir = None
+                download_dir = "~/Music"
         download_all_video_from_playlist(playlist_url, download_dir)
